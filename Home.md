@@ -18,7 +18,7 @@ This takes `{username:password}` in the body of the request.
 - `POST author/<str:id>/` will update an author given an author ID (`author_object`)
 - `GET api/authors` will return a list of all authors registered with the server (`author_list`)
 
-## Posts
+## Posts (Will return up to 5 comments within Post object and is paginated with a default page size of 50)
 - `GET author/<str:author_id>/posts/` will return all posts by a given author ID (`posts_object`)
 - `POST author/<str:author_id>/posts/` will create a new post (`posts_object`)
 - `GET author/<str:author_id>/posts/<str:id>/` will retrieve a post given an author ID and post ID (`post_object`)
