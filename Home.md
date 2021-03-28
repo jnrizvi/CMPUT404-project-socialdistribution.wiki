@@ -11,6 +11,8 @@ The following API urls are accepted, do with this as you need to.
 ## Login
 - `POST api/auth/login` will handle a user login request (`author_login`)
 
+This takes `{username:password}` in the body of the request.
+
 ## Author
 - `GET author/<str:id>/` will retrieve an author given an author ID (`author_object`)
 - `POST author/<str:id>/` will update an author given an author ID (`author_object`)
