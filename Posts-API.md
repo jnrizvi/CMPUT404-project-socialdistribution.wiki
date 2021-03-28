@@ -1,20 +1,18 @@
 ## Endpoints
 GET: `author/<str:author_id>/posts/` <br>
-Will perform an update on a specific author ID supplied in the path
+Will return all posts by a specified author ID in path
 
-GET: `api/<str:id>` <br>
-Will retrieve the specific author ID supplied in the path
+POST: `author/<str:author_id>/posts/` <br>
+Will create a new post for author ID specified in path
 
-GET: `api/authors` <br>
-Will return a list of all authors registered with the server
-### Response
-```
-{
-    "displayName": "Jon Snow",
-    "github": "https://github.com/jonsnow" 
-}
-```
+GET: `author/<str:author_id>/posts/<str:id>/` <br>
+Will retrieve the specific post given post ID for the specific author ID given
 
-### Response Code
-* On update and if a user is authorized `200 OK` is returned
-* If unauthorized `403 FORBIDDEN` is returned
+POST: `author/<str:author_id>/posts/<str:id>/` <br>
+Will allow for an update to be performed on the specific post's data given
+
+DELETE: `author/<str:author_id>/posts/<str:id>/` <br>
+Will allow deletion of the specific post by author of the post
+
+PUT: `author/<str:author_id>/posts/<str:id>/` <br>
+Will create a post given the specific author ID and post ID
