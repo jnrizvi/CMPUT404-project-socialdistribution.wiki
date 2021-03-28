@@ -1,0 +1,19 @@
+## Endpoints
+POST: `api/<str:id>/` <br>
+Will perform an update on a specific author ID supplied in the path
+
+GET: `api/<str:id>` <br>
+Will retrieve the specific author ID supplied in the path
+
+GET: `api/authors` 
+Will return a list of all authors registered with the server
+### Response
+```
+{
+    "displayName": "Jon Snow",
+    "github": "https://github.com/jonsnow" 
+}
+```
+
+### Response Code
+On update `200 OK` is returned
