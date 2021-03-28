@@ -16,5 +16,5 @@ Will return a list of all authors registered with the server
 ```
 
 ### Response Code
-* On update and if user is authorized `200 OK` is returned
+* On update and if a user is authorized `200 OK` is returned
 * If unauthorized `403 FORBIDDEN` is returned
