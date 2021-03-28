@@ -10,4 +10,5 @@ Will create a new Author
 }
 ```
 
-Status Code: 201 Created
+### Response Code
+On creation of a user `201 Created` is returned
