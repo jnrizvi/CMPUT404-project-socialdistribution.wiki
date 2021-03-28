@@ -5,7 +5,7 @@ Will perform an update on a specific author ID supplied in the path
 GET: `api/<str:id>` <br>
 Will retrieve the specific author ID supplied in the path
 
-GET: `api/authors` 
+GET: `api/authors` <br>
 Will return a list of all authors registered with the server
 ### Response
 ```
