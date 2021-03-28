@@ -5,6 +5,7 @@
 ### Request Body 
 `{username:password}`
 
-### Reponse Codes 
-On Login Error `404 Not Found` is returned
+### Response Code
+* On login and if a user is authorized `200 OK` is returned
+* If unauthorized `403 FORBIDDEN` is returned
 
