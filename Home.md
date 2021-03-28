@@ -34,3 +34,19 @@ The following API urls are accepted, do with this as you need to.
 
 ## Liked
 - `GET author/<str:author_id>/liked` will return all objects that an author liked (`liked_list`)
+
+## Querying
+- `POST api/query/displayName` will return all authors matching the queried display name (`display_names`)
+
+## Followers
+- `GET author/<str:author_id>/followers` will return a list of followers for a given author ID (`followers_list`)
+- `GET author/<str:author_id>/followers/<str:foreign_id>` will check if a follow exists for a given follower ID (`followers_object`)
+- `PUT author/<str:author_id>/followers/<str:foreign_id>` will create a follow for a given author ID following another author ID (`followers_object`)
+- `DELETE author/<str:author_id>/followers/<str:foreign_id>` will delete a follow for a given author ID following another author ID (`followers_object`)
+
+## Friends
+- `GET author/<str:author_id>/friends` will get a list of friends for a given author ID (`friends_object`)
+
+## Inbox
+- `GET author/<str:author_id>/inbox` will get the inbox for a given author ID (`inbox_object`)
+- `POST author/<str:author_id>/inbox` will create an item in the inbox of a given author ID (`inbox_object`)
