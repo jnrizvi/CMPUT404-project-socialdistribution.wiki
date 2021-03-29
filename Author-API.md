@@ -1,34 +1,13 @@
-## **GET** `author/<str:id>/`
-### **Description**:
-> Retrieves the author object specified by the id
-### **Request Body**:
-> No Body Required
-### **Sample Response**:
-```
-{
-    "type": "author",
-    "id": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
-    "host": "team6-project-socialdistrib.herokuapp.com",
-    "displayName": "Jeff",
-    "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
-    "github": "https://github.com/Jeff"
-}
-```
-<br>
+#### **GET** `author/<str:id>/`
 
-## **POST** `author/<str:id>/`
-### **Description**:
-> Updates the author object specified by the id in the request URL
-### **Request Body**:
-> | Field Name: | Value: |
-> | ----------- | -------------- |
-> | type (Optional) | "author" |
-> | id (Optional) | Should be a HATEOAS URL containing the UUID of the author at the end, will not be updated |
-> | host (Optional) | The hostname of the authors server |
-> | displayName (Required) | Should be a unique string for the users name |
-> | url (Optional) | Should be the URL of the user on the server |
-> | github (Required) | Should be the GitHub URL of the user |
-### **Sample Response**:
+This will retrieve the author information for a given author.
+
+## Request Requirements
+
+> No body Required
+
+### Sample Response
+
 ```
 {
     "type": "author",
@@ -39,14 +18,64 @@
     "github": "https://github.com/Jeff"
 }
 ```
-<br><br>
- 
-## **GET** `/authors`
-### **Description**: 
-> Will return a list of all authors registered with the local server
-### **Body**: 
-> No Body Required
-### **Sample Response**:
+
+#### **POST** `author/<str:id>/`
+
+This will update the author object specified by the id in the request URL.
+
+### Request Requirements
+
+The host, ID, and URL of the author cannot be changed, however they can be sent in the request for a standard author object. A JSON object requiring the following:
+
+| Field Name: | Value: |
+| :----------: | :------------: |
+| type (Optional) | "author" |
+| id (Optional) | Should be a HATEOAS URL containing the UUID of the author at the end, will not be updated |
+| host (Optional) | The hostname of the authors server |
+| displayName (Required) | Should be a unique string for the users name |
+| url (Optional) | Should be the URL of the user on the server |
+| github (Required) | Should be the GitHub URL of the user |
+
+### Sample Request
+
+```
+{
+    "type": "author",
+    "id": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "host": "team6-project-socialdistrib.herokuapp.com",
+    "displayName": "Jeff2",
+    "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "github": "https://github.com/Jeff2"
+}
+```
+
+### Sample Response
+
+```
+{
+    "type": "author",
+    "id": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "host": "team6-project-socialdistrib.herokuapp.com",
+    "displayName": "Jeff2",
+    "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "github": "https://github.com/Jeff2"
+}
+```
+
+#### **GET** `authors`
+
+This will return a list of all authors registered with the local server.
+
+## Request Requirements
+
+> No body requirements
+
+### Sample Request
+
+> No body request required
+
+### Sample Response
+
 ```
 [
     {
@@ -67,14 +96,9 @@
     }
 ]
 ```
-### Response
-```
-{
-    "displayName": "Jon Snow",
-    "github": "https://github.com/jonsnow" 
-}
-```
 
-### Response Code
-* On update and if a user is authorized `200 OK` is returned
-* If unauthorized `403 FORBIDDEN` is returned
+### Response Codes
+
+- `200 OK` upon a successful update of the author profile
+- `403 FORBIDDEN` if an user is attempting to change a profile they are not allowed to
+- `400 BAD REQUEST` if bad information is passed in the request
