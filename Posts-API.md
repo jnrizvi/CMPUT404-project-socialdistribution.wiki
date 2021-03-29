@@ -24,3 +24,7 @@ Will allow deletion of the specific post by author of the post
 ## PUT: `author/<str:author_id>/posts/<str:id>/`
 `posts_object`<br>
 Will create a post given the specific author ID and post ID
+
+## POST: `author/<str:author_id>/inbox`
+
+This will create a post for a specific author, intended for use with friends-only or private posts.
