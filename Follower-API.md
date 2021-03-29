@@ -73,8 +73,8 @@
 > | Field Name: | Value: |
 > | ----------- | -------------- |
 > | type (Optional) | "Follow" |
-> | actor (Required) | Should contain a valid author object |
-> | object (Required) | Should contain a valid author object |
+> | actor (Required) | Should contain a valid author object, see [Author API](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#request-body-1)|
+> | object (Required) | Should contain a valid author object, see [Author API](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#request-body-1) |
 ### **Sample Response**:
 ```
 {
