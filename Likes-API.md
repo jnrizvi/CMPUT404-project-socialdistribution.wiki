@@ -1,8 +1,8 @@
 ## Endpoints
-GET: `author/<str:author_id>/post/<str:post_id>/likes` `likes_post`<br>
+GET: `author/<str:author_id>/post/<str:post_id>/likes` : `likes_post`<br>
 Will retrieve all likes for a given authors Post ID specified in the path
 
-GET: `author/<str:author_id>/post/<str:post_id>/comments/<str:comment_id>/likes` `likes_comment`<br>
+GET: `author/<str:author_id>/post/<str:post_id>/comments/<str:comment_id>/likes` : `likes_comment`<br>
 Will retrieve all the likes for a given comment ID specified in the path
 
 ### Response Code
