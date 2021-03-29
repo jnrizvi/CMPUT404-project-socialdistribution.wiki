@@ -39,5 +39,3 @@ username:password
 
 - `200 OK` upon a successful login
 - `403 FORBIDDEN` if the authentication failed, or the user is not yet activated
-
-#### 
