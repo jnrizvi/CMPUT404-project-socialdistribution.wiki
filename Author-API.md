@@ -16,7 +16,7 @@
 ```
 <br>
 
-## **POST**
+## **POST** `author/<str:id>/`
 ### **Description**:
 > Updates the author object specified by the id in the request URL
 ### **Request Body**:
