@@ -1,12 +1,12 @@
-#### **GET** `author/<str:id>/`
+### **GET** `author/<str:id>/`
 
 This will retrieve the author information for a given author.
 
-## Request Requirements
+#### Request Requirements
 
 > No body Required
 
-### Sample Response
+#### Sample Response
 
 ```
 {
@@ -19,11 +19,11 @@ This will retrieve the author information for a given author.
 }
 ```
 
-#### **POST** `author/<str:id>/`
+### **POST** `author/<str:id>/`
 
 This will update the author object specified by the id in the request URL.
 
-### Request Requirements
+#### Request Requirements
 
 The host, ID, and URL of the author cannot be changed, however they can be sent in the request for a standard author object. A JSON object requiring the following:
 
@@ -36,7 +36,7 @@ The host, ID, and URL of the author cannot be changed, however they can be sent 
 | url (Optional) | Should be the URL of the user on the server |
 | github (Required) | Should be the GitHub URL of the user |
 
-### Sample Request
+#### Sample Request
 
 ```
 {
@@ -49,7 +49,7 @@ The host, ID, and URL of the author cannot be changed, however they can be sent 
 }
 ```
 
-### Sample Response
+#### Sample Response
 
 ```
 {
@@ -62,19 +62,19 @@ The host, ID, and URL of the author cannot be changed, however they can be sent 
 }
 ```
 
-#### **GET** `authors`
+### **GET** `authors`
 
 This will return a list of all authors registered with the local server.
 
-## Request Requirements
+#### Request Requirements
 
 > No body requirements
 
-### Sample Request
+#### Sample Request
 
 > No body request required
 
-### Sample Response
+#### Sample Response
 
 ```
 [
@@ -97,7 +97,7 @@ This will return a list of all authors registered with the local server.
 ]
 ```
 
-### Response Codes
+#### Response Codes
 
 - `200 OK` upon a successful update of the author profile
 - `403 FORBIDDEN` if an user is attempting to change a profile they are not allowed to
