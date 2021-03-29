@@ -1,5 +1,5 @@
 ## Endpoints
-POST: `api/auth/register` 
+POST: `api/auth/register` : `author_register`<br>
 Will create a new Author
 
 ### Response
