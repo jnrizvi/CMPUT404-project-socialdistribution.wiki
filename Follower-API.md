@@ -30,6 +30,8 @@
 }
 ```
 
+***
+
 `/author/<str:author_id>/followers/<str:foreign_id>`<br><br>
 **Accepted Methods**: <br>
 - **GET**
