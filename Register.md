@@ -37,7 +37,7 @@ A JSON object requires the following:
 }
 ```
 
-### Response Code
+### Response Codes
 
  - `201 Created` upon creation of an authenticated user and author
  - `400 Bad Request` if data is missing from the request
