@@ -67,15 +67,15 @@ The following API endpoints can be used to access the **Konnect** server.
 
 #### `author/<str:author_id>/followers`
 
-1. [**GET** will return a list of followers for a given author]()
+1. [**GET** will return a list of followers for a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#get)
 
 #### `author/<str:author_id>/followers/<str:foreign_id>`
 
-1. [**GET** will check if the foreign author is following the given author]()
+1. [**GET** will check if the foreign author is following the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#get-1)
 
-2. [**PUT** will create set the foreign author to follow the given author]()
+2. [**PUT** will create set the foreign author to follow the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#put)
 
-3. [**DELETE** will delete the follow of a foreign author to the given author]()
+3. [**DELETE** will delete the follow of a foreign author to the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#delete)
 
 ## Friends
 
