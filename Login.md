@@ -1,18 +1,40 @@
 # Server Login
 
-**POST**: `api/auth/login`
+#### **POST**: `api/auth/login`
 
 This will process a login request by a user on the server allowing them to authenticate and access content. If the user has recently registered they will be required to wait until their account has been activated by a server administrator.
 
+## Request Requirements
 
-## Endpoints
-* POST:  : `author_login`<br>
-Will handle a login request from a user
+A JSON object requiring the following:
 
-### Request Body 
-`{username:password}`
+| Key   | Required/Optional | Description |
+| :---: | :----: | :--: |
+| username | required | A username for login |
+| password | required | A password for login |
 
-### Response Code
-* On login and if a user is authorized `200 OK` is returned
-* If unauthorized `403 FORBIDDEN` is returned
+
+### Sample Request
+
+```
+{username:password}
+```
+
+### Sample Response
+
+```
+{
+    "type": "author",
+    "id": "https://team6-project-socialdistrib.herokuapp.com/author/ee786bd4483b41a2b6a01b45b94b578b",
+    "host": "team6-project-socialdistrib.herokuapp.com",
+    "displayName": "TommyShelby",
+    "url": "https://team6-project-socialdistrib.herokuapp.com/author/ee786bd4483b41a2b6a01b45b94b578b",
+    "github": "https://github.com/TommyShelby"
+}
+```
+
+### Response Codes
+
+- `200 OK` upon a successful login
+- `403 FORBIDDEN` if the authentication failed, or the user is not yet activated
 
