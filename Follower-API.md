@@ -1,12 +1,13 @@
-### `/author/<str:author_id>/followers`
-***
-## **GET**
+### GET `/author/<str:author_id>/followers`
 
-### **Description**: 
-> Returns a list of authors that follow the author specified in the URL.
-### **Request Body**: 
+This will return a list of authors that follow the author specified in the URL.
+
+#### Request Requirements
+
 > No Body Required
-### **Sample Response**:
+
+#### Sample Response
+
 ```
 {
     "type": "followers",
@@ -30,17 +31,23 @@
     ]
 }
 ```
-<br><br>
 
-### `/author/<str:author_id>/followers/<str:foreign_id>`
-***
-## **GET**
+#### Response Codes
 
-### **Description**: 
-> Retrieves the follow object if the author foreign_id follows the author author_id, regardless of whether or not they are friends.
-### **Request Body**: 
+- `200 OK` for a successful return of a list
+- `400 BAD REQUEST` if information is missing in the request
+- `403 FORBIDDEN` if the requesting user is not authenticated
+
+### GET `/author/<str:author_id>/followers/<str:foreign_id>`
+
+Retrieves the follow object if the author foreign_id follows the author author_id, regardless of whether or not they are friends.
+
+#### Request Body
+
 > No Body Required
-### **Sample Response**:
+
+#### Sample Response
+
 ```
 {
     "type": "Follow",
@@ -63,13 +70,12 @@
     }
 }
 ```
-<br>
 
-## **PUT**
+### PUT `/author/<str:author_id>/followers/<str:foreign_id>`
 
-### **Description**: 
-> Creates a follow between the authors where foreign_id wants to follow author_id. This will check if the reciprocal follow already exists and sets them to be friends.
-### **Request Body**:
+Creates a follow between the authors where foreign_id wants to follow author_id. This will check if the reciprocal follow already exists and sets them to be friends.
+
+#### Request Body
 > | Field Name: | Value: |
 > | ----------- | -------------- |
 > | type (Optional) | "Follow" |
@@ -100,12 +106,16 @@
 ```
 <br><br>
 
-## **DELETE**
-### **Description**: 
-> Delete foreign_id as a follower of author_id. This will undo friend status if a reciprocal follow exists. This will also not delete author_id as a follower of foreign_id, if such a follow exists.
-### **Request Body**: 
-> No Body Required
-### **Sample Response**:
+### DELETE `/author/<str:author_id>/followers/<str:foreign_id>`
+
+Delete foreign_id as a follower of author_id. This will undo friend status if a reciprocal follow exists. This will also not delete author_id as a follower of foreign_id, if such a follow exists.
+
+#### Request Body
+
+> No body required
+
+#### Sample Response
+
 ```
 {
     "type": "Follow",
