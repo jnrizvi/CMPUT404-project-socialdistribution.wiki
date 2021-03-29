@@ -10,7 +10,7 @@ The following API endpoints can be used to access the **Konnect** server.
 
 #### `api/auth/login`
 
-1. [**POST** will handle a user login](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Login-API#endpoints) 
+1. [**POST** will handle a user login](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Login) 
 
 ## Author
 
