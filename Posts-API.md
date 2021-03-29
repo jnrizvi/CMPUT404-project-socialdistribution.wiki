@@ -1,3 +1,5 @@
+Will return up to 5 comments within Post object and is paginated with a default page size of 50
+
 ## Endpoints
 GET: `author/<str:author_id>/posts/` <br>
 Will return all posts by a specified author ID in path
