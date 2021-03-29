@@ -137,7 +137,7 @@ This will return a list of items that the given author has liked.
 ]
 ```
 
-### Response Code
+#### Response Code
 - `200 OK` for a successful return of a list
 - `403 FORBIDDEN` if the requesting user is not authenticated
 - `400 BAD REQUEST` if information is missing in the request
