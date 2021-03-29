@@ -41,7 +41,6 @@
 ```
 <br><br>
  
-***
 ## **GET** `/authors`
 ### **Description**: 
 > Will return a list of all authors registered with the local server
