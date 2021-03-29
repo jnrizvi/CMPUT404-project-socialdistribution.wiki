@@ -47,3 +47,9 @@ The following API endpoints can be used to access the **Konnect** server.
 ### `author/<str:author_id>/post/<str:post_id>/comments/<str:comment_id>/likes`
 
 1. [**GET** will return all of the likes for a given comment](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Likes-API#get-authorstrauthor_idpoststrpost_idcommentsstrcomment_idlikes)
+
+### `author/<str:author_id>/inbox`
+
+1. [**POST** will create a like on a given post/comment](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Likes-API#post-authorstrauthor_idinbox)
+
+
