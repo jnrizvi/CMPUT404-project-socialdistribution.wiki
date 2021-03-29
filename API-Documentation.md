@@ -21,7 +21,7 @@ The following API endpoints can be used to access the **Konnect** server.
 
 #### `authors`
 
-1. [**GET** all author's on the server](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#get)
+1. [**GET** all author's on the server](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#get-authors)
 
 ## Post
 
