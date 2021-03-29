@@ -14,7 +14,7 @@ Github is an optional field.
 }
 ```
 
-### Sample Response
+## Sample Response
 ```
 {
     "type": "author",
