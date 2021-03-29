@@ -1,7 +1,7 @@
-### `/author/<str:author_id>/followers`<br><br>
-
-### **GET**
+### `/author/<str:author_id>/followers`
 ***
+## **GET**
+
 ### **Description**: 
 > Returns a list of authors that follow the author specified in the URL.
 ### **Request Body**: 
@@ -32,10 +32,10 @@
 ```
 <br><br>
 
-### `/author/<str:author_id>/followers/<str:foreign_id>`<br><br>
-
-### **GET**
+### `/author/<str:author_id>/followers/<str:foreign_id>`
 ***
+## **GET**
+
 ### **Description**: 
 > Retrieves the follow object if the author foreign_id follows the author author_id, regardless of whether or not they are friends.
 ### **Request Body**: 
@@ -65,8 +65,8 @@
 ```
 <br>
 
-### **PUT**
-***
+## **PUT**
+
 ### **Description**: 
 > Creates a follow between the authors where foreign_id wants to follow author_id. This will check if the reciprocal follow already exists and sets them to be friends.
 ### **Request Body**:
@@ -100,8 +100,7 @@
 ```
 <br><br>
 
-### **DELETE**
-***
+## **DELETE**
 ### **Description**: 
 > Delete foreign_id as a follower of author_id. This will undo friend status if a reciprocal follow exists. This will also not delete author_id as a follower of foreign_id, if such a follow exists.
 ### **Request Body**: 
