@@ -9,7 +9,7 @@ This will process a request to register a new user on the server when given a us
 A JSON object requires the following:
 
 | Key   | Required/Optional | Description |
-| :---: | :----: | |
+| :---: | :----: | :--: |
 | username | required | The server username |
 | password | required | The server password |
 | displayName | required | The name they want displayed |
