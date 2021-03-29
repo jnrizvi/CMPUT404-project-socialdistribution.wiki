@@ -2,11 +2,15 @@ The following API endpoints can be used to access the **Konnect** server.
 
 ## Register
 
-1. [**POST** will handle creating a user](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Register-API#endpoints): `api/auth/register`
+### `api/auth/register`
+
+1. [**POST** will handle creating a user](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Register-API#endpoints)
 
 ## Login
 
-1. [**POST** will handle a user login](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Login-API#endpoints): `api/auth/login`
+### `api/auth/login`
+
+1. [**POST** will handle a user login](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Login-API#endpoints) 
 
 ## Author
 
