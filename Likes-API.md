@@ -1,4 +1,4 @@
-## GET `author/<str:author_id>/post/<str:post_id>/likes`
+### GET `author/<str:author_id>/post/<str:post_id>/likes`
 
 This will retrieve all likes for a given author.
 
