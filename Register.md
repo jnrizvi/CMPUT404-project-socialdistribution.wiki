@@ -1,7 +1,5 @@
 # Server Registration
 
-#### Endpoint
-
 **POST**: `api/auth/register`
 
 This will process a request to register a new user on the server when given a username, password, display name and github.
