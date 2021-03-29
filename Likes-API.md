@@ -2,11 +2,11 @@
 
 This will retrieve all likes for a given author.
 
-### Request Requirements
+#### Request Requirements
 
 > No body required
 
-### Sample Response
+#### Sample Response
 
 ```
 [
@@ -40,7 +40,7 @@ This will retrieve all likes for a given author.
   }
 ]
 ```
-### Response Codes
+#### Response Codes
 
 - `200 OK` for a successful return of a list
 - `403 FORBIDDEN` if the requesting user is not authenticated
