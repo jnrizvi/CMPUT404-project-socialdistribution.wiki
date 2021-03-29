@@ -52,6 +52,8 @@ This will return all items sent to the author's inbox.
     ]
 }
 ```
+- `403` - The requesting user is not allowed to view the inbox of this author.
+- `200` - The requesting user is shown all items in the inbox of the provided author.
 
 ## Delete
 DELETE `author/<str:author_id>/inbox`
