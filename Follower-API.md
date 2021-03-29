@@ -72,7 +72,7 @@
 ### **Request Body**:
 > | Field Name: | Value: |
 > | ----------- | -------------- |
-> | Type (Optional) | "Follow" |
+> | type (Optional) | "Follow" |
 > | actor (Required) | Should contain a valid author object |
 > | object (Required) | Should contain a valid author object |
 ### **Sample Response**:
