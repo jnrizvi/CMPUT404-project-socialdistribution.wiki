@@ -1,5 +1,59 @@
 # Inbox
 
+## Create
+POST `author/<str:author_id>/inbox`
+This will add an object to the inbox of the provided author.
+
+### Sample Request - Follow
+
+```
+{
+    "type": "Follow",
+    "summary": "ArthurShelby wants to follow TommyShelby",
+    "actor": {
+        "type": "author",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/aaa41dc8b93f4330880b0fb30380c88d",
+        "host": "team6-project-socialdistrib.herokuapp.com",
+        "displayName": "ArthurShelby",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/author/aaa41dc8b93f4330880b0fb30380c88d",
+        "github": "http://github.com/ArthurShelby"
+     },
+     "object": {
+        "type": "author",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c34b84a44951d53b472a08",
+        "host": "localhost:8000",
+        "displayName": "TommyShelby",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/42d2d52bf6c34b84a44951d53b472a08",
+        "github": "https://github.com/TommyShelby"
+     }
+}
+```
+### Sample Response - Follow
+```
+{
+    "type": "Follow",
+    "summary": "ArthurShelby wants to follow TommyShelby",
+    "actor": {
+        "type": "author",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/aaa41dc8b93f4330880b0fb30380c88d",
+        "host": "team6-project-socialdistrib.herokuapp.com",
+        "displayName": "ArthurShelby",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/author/aaa41dc8b93f4330880b0fb30380c88d",
+        "github": "http://github.com/ArthurShelby"
+     },
+     "object": {
+        "type": "author",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c34b84a44951d53b472a08",
+        "host": "localhost:8000",
+        "displayName": "TommyShelby",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/42d2d52bf6c34b84a44951d53b472a08",
+        "github": "https://github.com/TommyShelby"
+     }
+}
+```
+
+ 
+
 ## List
 
 GET `author/<str:author_id>/inbox`
