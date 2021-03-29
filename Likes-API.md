@@ -47,7 +47,7 @@ This will retrieve all likes for a given author.
 - `400 BAD REQUEST` if information is missing in the request
 
 
-## GET: `author/<str:author_id>/post/<str:post_id>/comments/<str:comment_id>/likes`
+### GET: `author/<str:author_id>/post/<str:post_id>/comments/<str:comment_id>/likes`
 
 This will retrieve all the likes for a given comment specified in the path.
 
@@ -95,7 +95,7 @@ This will retrieve all the likes for a given comment specified in the path.
 - `403 FORBIDDEN` if the requesting user is not authenticated
 - `400 BAD REQUEST` if information is missing in the request
 
-## GET: `author/<str:author_id>/liked`
+### GET: `author/<str:author_id>/liked`
 
 This will return a list of items that the given author has liked.
 
