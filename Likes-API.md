@@ -2,7 +2,7 @@
 
 This will retrieve all likes for a given author.
 
-## Request Requirements
+### Request Requirements
 
 > No body required
 
