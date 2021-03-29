@@ -10,8 +10,8 @@ A JSON object requires the following:
 
 | Key   | Required/Optional | Description |
 | :---: | :----: | :--: |
-| username | required | The server username |
-| password | required | The server password |
+| username | required | A username for login |
+| password | required | A password for login |
 | displayName | required | The name they want displayed |
 | github | optional | The user's github to be linked to |
 
