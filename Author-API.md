@@ -11,10 +11,10 @@ This will retrieve the author information for a given author.
 ```
 {
     "type": "author",
-    "id": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
-    "host": "team6-project-socialdistrib.herokuapp.com",
+    "id": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "host": "https://team6-project-socialdistrib.herokuapp.com/",
     "displayName": "Jeff",
-    "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "url": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
     "github": "https://github.com/Jeff"
 }
 ```
@@ -41,10 +41,10 @@ The host, ID, and URL of the author cannot be changed, however they can be sent 
 ```
 {
     "type": "author",
-    "id": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
-    "host": "team6-project-socialdistrib.herokuapp.com",
+    "id": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "host": "https://team6-project-socialdistrib.herokuapp.com/",
     "displayName": "Jeff2",
-    "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "url": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
     "github": "https://github.com/Jeff2"
 }
 ```
@@ -54,10 +54,10 @@ The host, ID, and URL of the author cannot be changed, however they can be sent 
 ```
 {
     "type": "author",
-    "id": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
-    "host": "team6-project-socialdistrib.herokuapp.com",
+    "id": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "host": "https://team6-project-socialdistrib.herokuapp.com/",
     "displayName": "Jeff2",
-    "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+    "url": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
     "github": "https://github.com/Jeff2"
 }
 ```
@@ -80,18 +80,18 @@ This will return a list of all authors registered with the local server.
 [
     {
         "type": "author",
-        "id": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
-        "host": "team6-project-socialdistrib.herokuapp.com",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+        "host": "https://team6-project-socialdistrib.herokuapp.com/",
         "displayName": "Jeff",
-        "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
         "github": "https://github.com/Jeff/"
     },
     {
         "type": "author",
-        "id": "http://team6-project-socialdistrib.herokuapp.com/author/6978b496f79d59fa9aa9648bf88dbaaf",
-        "host": "team6-project-socialdistrib.herokuapp.com",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/6978b496f79d59fa9aa9648bf88dbaaf",
+        "host": "https://team6-project-socialdistrib.herokuapp.com/",
         "displayName": "Jim",
-        "url": "http://team6-project-socialdistrib.herokuapp.com/author/6978b496f79d59fa9aa9648bf88dbaaf",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/author/6978b496f79d59fa9aa9648bf88dbaaf",
         "github": "https:/tim.com/"
     }
 ]
