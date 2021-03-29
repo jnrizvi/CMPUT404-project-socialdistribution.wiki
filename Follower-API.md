@@ -37,7 +37,9 @@ This will return a list of authors that follow the author specified in the URL.
 - `200 OK` for a successful return of a list
 - `400 BAD REQUEST` if information is missing in the request
 - `403 FORBIDDEN` if the requesting user is not authenticated
+
 <br><br>
+
 ### GET `/author/<str:author_id>/followers/<str:foreign_id>`
 
 Retrieves the follow object if the author foreign_id follows the author author_id, regardless of whether or not they are friends.
@@ -71,6 +73,7 @@ Retrieves the follow object if the author foreign_id follows the author author_i
 }
 ```
 <br><br>
+
 ### PUT `/author/<str:author_id>/followers/<str:foreign_id>`
 
 Creates a follow between the authors where foreign_id wants to follow author_id. This will check if the reciprocal follow already exists and sets them to be friends.
