@@ -1,6 +1,6 @@
 ## Endpoints
-* POST: `api/auth/login`
-<br>Will handle a login request from a user
+* POST: `api/auth/login` : `author_login`<br>
+Will handle a login request from a user
 
 ### Request Body 
 `{username:password}`
