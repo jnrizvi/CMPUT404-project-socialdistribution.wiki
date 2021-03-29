@@ -22,7 +22,7 @@ This will retrieve all likes for a given author.
          "url":"https://team6-project-socialdistrib.herokuapp.com/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
          "github":"http://github.com/laracroft"
      },
-     "object":"https://team6-project-socialdistrib.herokuapp.com/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e"
+     "object":"https://team6-project-socialdistrib.herokuapp.com/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/800efa883dda1e11db47671c4a3bbd9e"
   },
   {
      "@context": "https://www.w3.org/ns/activitystreams",
