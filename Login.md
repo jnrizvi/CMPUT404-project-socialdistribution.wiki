@@ -28,7 +28,7 @@ username:password
 {
     "type": "author",
     "id": "https://team6-project-socialdistrib.herokuapp.com/author/ee786bd4483b41a2b6a01b45b94b578b",
-    "host": "team6-project-socialdistrib.herokuapp.com",
+    "host": "https://team6-project-socialdistrib.herokuapp.com/",
     "displayName": "TommyShelby",
     "url": "https://team6-project-socialdistrib.herokuapp.com/author/ee786bd4483b41a2b6a01b45b94b578b",
     "github": "https://github.com/TommyShelby"
