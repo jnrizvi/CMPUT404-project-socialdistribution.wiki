@@ -1,11 +1,8 @@
 ## Endpoints
-POST: `api/<str:id>/` <br>
+POST: `api/<str:id>/` : `author_object`<br>
 Will perform an update on a specific author ID supplied in the path
 
-GET: `api/<str:id>` <br>
-Will retrieve the specific author ID supplied in the path
-
-GET: `api/authors` <br>
+GET: `api/authors` : `author_list`<br>
 Will return a list of all authors registered with the server
 ### Response
 ```
