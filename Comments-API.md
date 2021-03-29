@@ -1,10 +1,74 @@
-## GET: `author/<str:author_id>/posts/<str:post_id>/comments`
-`comments_object`<br>
-Will retrieve all the comments for a specific Post ID supplied in the path
+### `author/<str:author_id>/posts/<str:post_id>/comments`
+***
+## **GET**
 
-## POST: `author/<str:author_id>/posts/<str:post_id>/comments`
-`comments_object`<br>
-Will create a comment on a given Post ID specified in the path
+### **Description**:
+> Returns a paginated list of comments on that post specified by the author of the post and posts id. The list of comments will be sorted newest to oldest.
+### **Request body**:
+> No Body Required
+### **Sample Response**:
+```
+[
+    {
+        "type": "comment",
+        "author": {
+            "type": "author",
+            "id": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+            "host": "https://team6-project-socialdistrib.herokuapp.com/",
+            "displayName": "Jeff",
+            "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+            "github": "https://github.com/jeff/"
+        },
+        "comment": "I love this content!",
+        "contentType": "text/plain",
+        "published": "2021-03-28T05:23:03.889606Z",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c44b84a44951d53b572a08/posts/aa5d8caa15954e42a39698588f0c473e/comments/ac40f36781874a50a6903e49dcd0fee6"
+    },
+    {
+        "type": "comment",
+        "author": {
+            "type": "author",
+            "id": "https://team6-project-socialdistrib.herokuapp.com/author/6978b496f79d59fa9aa9648bf88dbaaf",
+            "host": "https://team6-project-socialdistrib.herokuapp.com/",
+            "displayName": "Jim",
+            "url": "https://team6-project-socialdistrib.herokuapp.com/author/6978b496f79d59fa9aa9648bf88dbaaf",
+            "github": "https://github.com/Jim/"
+        },
+        "comment": "I do not agree with this post, but I think its okay to disagree on things!",
+        "contentType": "text/plain",
+        "published": "2021-03-28T05:14:21.341201Z",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c44b84a44951d53b572a08/posts/aa5d8caa15954e42a39698588f0c473e/comments/f5722085ab7448c998ef0e4d3568666f"
+    }
+]
+```
+<br><br>
 
-### Response Code
-* On creation of a post `201 CREATED` is returned
+## **POST**
+
+### **Description**:
+> Creates a post with the data specified in the body and a generated id.
+### **Request body**:
+> | Field Name: | Value: |
+> | ----------- | -------------- |
+> | type (Optional) | "comment" |
+> | author (Required) | Should contain a valid author object, see [Author API](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#request-body-1)|
+> | comment (Required) | Should contain the the text of the comment itself |
+> | contentType (Required) | Should contain the content type of the "comment" field |
+### **Sample Response**:
+```
+{
+    "type": "comment",
+    "author": {
+        "type": "author",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+        "host": "https://team6-project-socialdistrib.herokuapp.com/",
+        "displayName": "Jeff",
+        "url": "http://team6-project-socialdistrib.herokuapp.com/author/21d2d52bf3c34b84a45951d53b472a08",
+        "github": "https://github.com/jeff/"
+    },
+    "comment": "I love this content!",
+    "contentType": "text/plain",
+    "published": "2021-03-28T05:23:03.889606Z",
+    "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c44b84a44951d53b572a08/posts/aa5d8caa15954e42a39698588f0c473e/comments/ac40f36781874a50a6903e49dcd0fee6"
+}
+```
