@@ -44,6 +44,10 @@ The following API endpoints can be used to access the **Konnect** server.
 1. [**GET** will return all of the comments for a given post](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Comments-API#get-authorstrauthor_idpostsstrpost_idcomments)
 2. [**POST** will create a comment for a given post](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Comments-API#post-authorstrauthor_idpostsstrpost_idcomments)
 
+### `author/<str:author_id>/inbox
+
+3. [**POST** will send a comment to the inbox of the post author]()
+
 ## Likes
 
 ### `author/<str:author_id>/post/<str:post_id>/likes`
@@ -61,3 +65,29 @@ The following API endpoints can be used to access the **Konnect** server.
 ### `author/<str:author_id>/liked`
 
 1. [**GET** will return all objects that an author liked](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Likes-API#get-authorstrauthor_idliked)
+
+## Follows
+
+### `author/<str:author_id>/followers`
+
+1. [**GET** will return a list of followers for a given author]()
+
+### `author/<str:author_id>/followers/<str:foreign_id>`
+
+1. [**GET** will check if the foreign author is following the given author]()
+
+2. [**PUT** will create set the foreign author to follow the given author]()
+
+3. [**DELETE** will delete the follow of a foreign author to the given author]()
+
+## Friends
+
+### `author/<str:author_id>/followers/<str:foreign_id>`
+
+1. [**GET** will return a list of friends for a given author]()
+
+## Inbox
+
+### `author/<str:author_id>/inbox`
+
+1. [**GET** will return all of the inbox items for a given author]()
