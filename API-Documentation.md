@@ -79,7 +79,7 @@ The following API endpoints can be used to access the **Konnect** server.
 
 ## Friends
 
-#### `author/<str:author_id>/followers/<str:foreign_id>`
+#### `author/<str:author_id>/friends`
 
 1. [**GET** will return a list of friends for a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Friends#get-authorstrauthor_idfollowersstrforeign_id)
 
