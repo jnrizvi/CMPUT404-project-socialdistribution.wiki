@@ -52,4 +52,6 @@ The following API endpoints can be used to access the **Konnect** server.
 
 1. [**POST** will create a like on a given post/comment](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Likes-API#post-authorstrauthor_idinbox)
 
+### `author/<str:author_id>/liked`
 
+1. [**GET** will return all objects that an author liked](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Likes-API#get-authorstrauthor_idliked)
