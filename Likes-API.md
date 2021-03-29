@@ -7,6 +7,10 @@ Will retrieve all likes for a given authors Post ID specified in the path
 `likes_comment`<br>
 Will retrieve all the likes for a given comment ID specified in the path
 
+## POST: `author/<str:author_id>/inbox`
+
+
+
 ### Response Code
 * If the user is unauthorized `403 FORBIDDEN` is returned
 * If no specific author ID or post ID is specified `400 BAD_REQUEST` is returned
