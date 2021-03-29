@@ -1,7 +1,4 @@
-
-### `author/<str:id>/`
-***
-## **GET**
+## **GET** `author/<str:id>/`
 ### **Description**:
 > Retrieves the author object specified by the id
 ### **Request Body**:
