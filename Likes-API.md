@@ -1,6 +1,29 @@
-## GET: `author/<str:author_id>/post/<str:post_id>/likes`
-`likes_post`<br>
-Will retrieve all likes for a given authors Post ID specified in the path
+#### GET `author/<str:author_id>/post/<str:post_id>/likes`
+
+This will retrieve all likes for a given author.
+
+## Request Requirements
+
+> No body required
+
+### Sample Response
+
+```
+{
+     "@context": "https://www.w3.org/ns/activitystreams",
+     "summary": "Lara Croft Likes your post",         
+     "type": "Like",
+     "author":{
+         "type":"author",
+         "id":"https://team6-project-socialdistrib.herokuapp.com/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+         "host":"https://team6-project-socialdistrib.herokuapp.com/",
+         "displayName":"Lara Croft",
+         "url":"https://team6-project-socialdistrib.herokuapp.com/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+         "github":"http://github.com/laracroft"
+     },
+     "object":"https://team6-project-socialdistrib.herokuapp.com/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e"
+}
+```
 
 ## GET: `author/<str:author_id>/post/<str:post_id>/comments/<str:comment_id>/likes`
 
