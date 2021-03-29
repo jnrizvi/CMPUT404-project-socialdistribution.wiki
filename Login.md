@@ -18,7 +18,7 @@ A JSON object requiring the following:
 
 ```
 {
-username:password
+    username:password
 }
 ```
 
