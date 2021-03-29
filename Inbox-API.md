@@ -21,7 +21,7 @@ This will add an object to the inbox of the provided author.
      "object": {
         "type": "author",
         "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c34b84a44951d53b472a08",
-        "host": "localhost:8000",
+        "host": "team6-project-socialdistrib.herokuapp.com",
         "displayName": "TommyShelby",
         "url": "https://team6-project-socialdistrib.herokuapp.com/42d2d52bf6c34b84a44951d53b472a08",
         "github": "https://github.com/TommyShelby"
@@ -44,7 +44,7 @@ This will add an object to the inbox of the provided author.
      "object": {
         "type": "author",
         "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c34b84a44951d53b472a08",
-        "host": "localhost:8000",
+        "host": "team6-project-socialdistrib.herokuapp.com",
         "displayName": "TommyShelby",
         "url": "https://team6-project-socialdistrib.herokuapp.com/42d2d52bf6c34b84a44951d53b472a08",
         "github": "https://github.com/TommyShelby"
