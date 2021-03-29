@@ -10,7 +10,7 @@ This will return all items sent to the author's inbox.
 > No body is required
 
 ### Sample Response
-
+```
 {
     "type": "inbox",
     "author": "http://localhost:8000/author/42d2d52bf6c34b84a44951d53b472a08",
@@ -51,7 +51,7 @@ This will return all items sent to the author's inbox.
         }
     ]
 }
-
+```
 
 ## Delete
 DELETE `author/<str:author_id>/inbox`
