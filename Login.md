@@ -18,7 +18,7 @@ A JSON object requiring the following:
 
 ```
 {
-    "username": "TommyShelby"
+    "username": "TommyShelby",
     "password": "peakyblinders" 
 }
 ```
