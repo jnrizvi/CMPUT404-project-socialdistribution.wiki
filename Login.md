@@ -17,7 +17,9 @@ A JSON object requiring the following:
 ### Sample Request
 
 ```
-{username:password}
+{
+username:password
+}
 ```
 
 ### Sample Response
@@ -38,3 +40,4 @@ A JSON object requiring the following:
 - `200 OK` upon a successful login
 - `403 FORBIDDEN` if the authentication failed, or the user is not yet activated
 
+#### 
