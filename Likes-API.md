@@ -9,6 +9,7 @@ Will retrieve all the likes for a given comment ID specified in the path
 
 ## POST: `author/<str:author_id>/inbox`
 
+## GET: `author/<str:author_id>/liked`
 
 
 ### Response Code
