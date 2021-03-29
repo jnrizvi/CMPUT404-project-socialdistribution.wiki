@@ -2,11 +2,11 @@
 
 **POST**: `api/auth/register`
 
-This will process a request to register a new user on the server when given a username, password, display name and github.
+This will process a request to register a new user on the server when given a username, password, display name and github. If the user has recently registered they will be required to wait until their account has been activated by a server administrator.
 
 ## Request Requirements
 
-A JSON object requires the following:
+A JSON object requiring the following:
 
 | Key   | Required/Optional | Description |
 | :---: | :----: | :--: |
