@@ -1,2 +1,2 @@
-### GET `/author/<str:author_id>/followers/<str:foreign_id>`
+### GET `/author/<str:author_id>/friends
 
