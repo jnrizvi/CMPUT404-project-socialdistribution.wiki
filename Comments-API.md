@@ -42,6 +42,12 @@ Returns a paginated list of comments on that post specified by the author of the
     }
 ]
 ```
+#### Response Codes
+
+- `200 OK` for a successful comment
+- `403 FORBIDDEN` if the requesting user is not authenticated
+- `400 BAD REQUEST` if information is missing in the request
+
 <br><br>
 
 ### POST `author/<str:author_id>/posts/<str:post_id>/comments`
@@ -77,6 +83,6 @@ Creates a post with the data specified in the body and a generated id.
 ```
 #### Response Codes
 
-- `200 OK` for a successful return of a list
+- `200 OK` for a successful comment
 - `403 FORBIDDEN` if the requesting user is not authenticated
 - `400 BAD REQUEST` if information is missing in the request
