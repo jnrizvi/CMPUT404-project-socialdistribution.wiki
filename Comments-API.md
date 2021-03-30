@@ -1,12 +1,13 @@
-### `author/<str:author_id>/posts/<str:post_id>/comments`
-***
-## **GET**
 
-### **Description**:
-> Returns a paginated list of comments on that post specified by the author of the post and posts id. The list of comments will be sorted newest to oldest.
-### **Request body**:
-> No Body Required
-### **Sample Response**:
+### GET `author/<str:author_id>/posts/<str:post_id>/comments`
+
+Returns a paginated list of comments on that post specified by the author of the post and posts id. The list of comments will be sorted newest to oldest.
+
+#### Request Requirements
+
+> No body required
+
+#### Sample Response
 ```
 [
     {
@@ -43,18 +44,20 @@
 ```
 <br><br>
 
-## **POST**
+### POST `author/<str:author_id>/posts/<str:post_id>/comments`
 
-### **Description**:
-> Creates a post with the data specified in the body and a generated id.
-### **Request body**:
-> | Field Name: | Value: |
-> | ----------- | -------------- |
-> | type (Optional) | "comment" |
-> | author (Required) | Should contain a valid author object, see [Author API](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#request-body-1)|
-> | comment (Required) | Should contain the the text of the comment itself |
-> | contentType (Required) | Should contain the content type of the "comment" field |
-### **Sample Response**:
+Creates a post with the data specified in the body and a generated id.
+
+#### Request body
+
+| Field Name: | Value: |
+| ----------- | -------------- |
+| type (Optional) | "comment" |
+| author (Required) | Should contain a valid author object, see [Author API](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#request-body-1)|
+| comment (Required) | Should contain the the text of the comment itself |
+| contentType (Required) | Should contain the content type of the "comment" field |
+
+#### Sample Response
 ```
 {
     "type": "comment",
@@ -72,3 +75,8 @@
     "id": "https://team6-project-socialdistrib.herokuapp.com/author/42d2d52bf6c44b84a44951d53b572a08/posts/aa5d8caa15954e42a39698588f0c473e/comments/ac40f36781874a50a6903e49dcd0fee6"
 }
 ```
+#### Response Codes
+
+- `200 OK` for a successful return of a list
+- `403 FORBIDDEN` if the requesting user is not authenticated
+- `400 BAD REQUEST` if information is missing in the request
