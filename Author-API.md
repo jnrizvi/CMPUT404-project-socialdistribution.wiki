@@ -19,7 +19,13 @@ This will retrieve the author information for a given author.
 }
 ```
 
-### **POST** `author/<str:id>/`
+#### Response Codes
+
+- `200 OK` upon a successful retrieval of a profile
+- `403 FORBIDDEN` if an user is not authenticated
+- `400 BAD REQUEST` if bad information is passed in the request
+
+### POST `author/<str:id>/`
 
 This will update the author object specified by the id in the request URL.
 
