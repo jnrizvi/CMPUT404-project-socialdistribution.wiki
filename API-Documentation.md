@@ -89,4 +89,4 @@ The following API endpoints can be used to access the **Konnect** server.
 
 1. [**GET** will return all of the inbox items for a given author]()
 
-2. [**POST** will create a new inbox item for a given author]()
+2. [**POST** will create a new inbox item for a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Inbox-API#create)
