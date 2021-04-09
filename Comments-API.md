@@ -84,5 +84,4 @@ Creates a post with the data specified in the body and a generated id.
 #### Response Codes
 
 - `201 CREATED` for a successful comment
-- `403 FORBIDDEN` if the requesting user is not authenticated
-- `400 BAD REQUEST` if the information is missing in the request
+- `404 NOT FOUND` if the post to comment on is not found in database
