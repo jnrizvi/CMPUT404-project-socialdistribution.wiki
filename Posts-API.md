@@ -131,7 +131,7 @@ This will create a new post for a given author.
         "url": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47",
         "github": "github.com/fredford"
     }
-},
+}
 ```
 
 #### Sample Response
