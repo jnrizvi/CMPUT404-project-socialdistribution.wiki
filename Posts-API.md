@@ -105,9 +105,6 @@ This will create a new post for a given author.
 {
     "type": "post",
     "title": "This is the third best post of all time",
-    "id": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47/posts/abcdefc8cb4a47879c95442f0ee2a514",
-    "source": "https://team6-project-socialdistrib.herokuapp.com/",
-    "origin": "https://team6-project-socialdistrib.herokuapp.com/",
     "description": "this is a text post",
     "contentType": "text/plain",
     "content": "This is some text that goes in the post body",
@@ -116,11 +113,6 @@ This will create a new post for a given author.
         "post",
         "author"
     ],
-    "count": 0,
-    "size": 50,
-    "commentLink": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47/posts/abcdefc8cb4a47879c95442f0ee2a514/comments",
-    "comments": [],
-    "published": "2021-04-01T19:07:34.802718Z",
     "visibility": "PUBLIC",
     "unlisted": false,
     "author": {
