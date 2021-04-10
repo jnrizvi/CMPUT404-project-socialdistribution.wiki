@@ -61,6 +61,7 @@ Creates a post with the data specified in the body and a generated id.
 | type (Optional) | "comment" |
 | author (Required) | Should contain a valid author object, see [Author API](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Author-API#request-body-1)|
 | comment (Required) | Should contain the the text of the comment itself |
+| comments (Optional) | Can optionally contain the link to the comments of the object that is being commented on |
 | contentType (Required) | Should contain the content type of the "comment" field |
 
 #### Sample Response
@@ -85,3 +86,5 @@ Creates a post with the data specified in the body and a generated id.
 
 - `201 CREATED` for a successful comment
 - `404 NOT FOUND` if the post to comment on is not found in database
+- `403 FORBIDDEN` if the request is not the authenticated or the authenticated user is not the comments author
+- `400 BAD REQUEST` if the request to create the comment on a remote server is not accepted
