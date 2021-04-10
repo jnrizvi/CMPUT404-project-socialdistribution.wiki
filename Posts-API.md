@@ -245,32 +245,26 @@ This will allow for an update to be performed on the specific post's data given.
 ```
 {
     "type": "post",
-    "title": "This is the third best post of all time",
-    "id": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47/posts/abcdefc8cb4a47879c95442f0ee2a514",
+    "title": "This is the fourth best post of all time",
+    "id": "https://team6-project-socialdistrib.herokuapp.com/author/0a7be08157a0455cb5de770dd0cc17e2/posts/956481b6272e40af9d9ac7b50def9d7a",
     "source": "https://team6-project-socialdistrib.herokuapp.com/",
-    "origin": "https://team6-project-socialdistrib.herokuapp.com/",
     "description": "this is a text post",
     "contentType": "text/plain",
-    "content": "This is some text that goes in the post body",
+    "content": "This is some text that goes in the post body HELLO",
     "categories": [
         "Test",
         "post",
         "author"
     ],
-    "count": 0,
-    "size": 50,
-    "commentLink": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47/posts/abcdefc8cb4a47879c95442f0ee2a514/comments",
-    "comments": [],
-    "published": "2021-04-01T19:07:34.802718Z",
     "visibility": "PUBLIC",
     "unlisted": false,
     "author": {
         "type": "author",
-        "id": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47",
+        "id": "https://team6-project-socialdistrib.herokuapp.com/author/0a7be08157a0455cb5de770dd0cc17e2",
         "host": "https://team6-project-socialdistrib.herokuapp.com/",
-        "displayName": "fraser",
-        "url": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47",
-        "github": "github.com/fredford"
+        "displayName": "fraser91",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/author/0a7be08157a0455cb5de770dd0cc17e2",
+        "github": "github.com/fraser91"
     }
 }
 ```
