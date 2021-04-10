@@ -272,7 +272,7 @@ This will allow for an update to be performed on the specific post's data given.
         "url": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47",
         "github": "github.com/fredford"
     }
-},
+}
 ```
 
 #### Sample Response
@@ -389,7 +389,7 @@ This will create a post given the specific author ID and post ID.
         "url": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47",
         "github": "github.com/fredford"
     }
-},
+}
 ```
 
 #### Sample Response
@@ -484,7 +484,7 @@ This will create a post for a specific author, intended for use with friends-onl
         "url": "https://team6-project-socialdistrib.herokuapp.com/author/a3b412cdef384862ad5fb8a5366e0e47",
         "github": "github.com/fredford"
     }
-},
+}
 ```
 
 #### Sample Response
