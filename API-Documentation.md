@@ -35,7 +35,7 @@ The following API endpoints can be used to access the **Konnect** server.
 
 #### `author/<str:author_id>/posts/<str:id>/`
 
-1. [**GET** will return a specific post by a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Posts-API#get-authorstrauthor_idpostsstrid)
+1. [**GET** will return a specific post by a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Retrieve-Post-by-ID)
 2. [**POST** will update a specific post by a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Posts-API#post-authorstrauthor_idpostsstrid)
 3. [**DELETE** will delete a specific post by a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Posts-API#delete-authorstrauthor_idpostsstrid)
 4. [**PUT** will create a post for a specific post ID by a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Posts-API#put-authorstrauthor_idpostsstrid)
