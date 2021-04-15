@@ -23,6 +23,10 @@ The following API endpoints can be used to access the **Konnect** server.
 
 1. [**GET** all author's on the server](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/List-Local-Authors)
 
+#### `authors?more=True`
+
+1. [**GET** all author's on all servers](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/List-Local-and-Remote-Authors)
+
 ## Post
 
 #### `author/<str:author_id>/posts/`
