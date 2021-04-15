@@ -6,7 +6,7 @@ This will return a list of all authors registered with the local server.
 
 Basic authorization (base64 encoded `username:password`) or token authorization is required:
 
-`--header "Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="`
+`--header "Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="`<br>
 `--header "Authorization: Token 9d9ed917fe1ead2d1e27ac7dc233348ed2e3d4c0"
 
 
