@@ -50,8 +50,8 @@ The following API endpoints can be used to access the **Konnect** server.
 
 #### `author/<str:author_id>/posts/<str:post_id>/comments`
 
-1. [**GET** will return all of the comments for a given post](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Comments-API#get-authorstrauthor_idpostsstrpost_idcomments)
-2. [**POST** will create a comment for a given post](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Comments-API#post-authorstrauthor_idpostsstrpost_idcomments)
+1. [**GET** will return all of the comments for a given post](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Comments-API)
+2. [**POST** will create a comment for a given post](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Create-a-new-Comment-on-a-Post)
 
 ## Likes
 
