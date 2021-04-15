@@ -42,7 +42,7 @@ The following API endpoints can be used to access the **Konnect** server.
 
 #### `author/<str:author_id>/inbox`
 
-1. [**POST** will create a post to a specific author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Likes-API#get-authorstrauthor_idliked)
+1. [**POST** will create a post to a specific author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Share-message-a-post)
 
 
 
