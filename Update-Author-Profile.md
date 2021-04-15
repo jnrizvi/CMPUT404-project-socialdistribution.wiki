@@ -43,5 +43,7 @@ The host, ID, and URL of the author cannot be changed, however they can be sent 
 #### Response Codes
 
 - `200 OK` upon a successful retrieval of a profile
-- `403 FORBIDDEN` if an user is not authenticated
 - `400 BAD REQUEST` if bad information is passed in the request
+- `403 FORBIDDEN` if an user is not authenticated
+- `404 NOT FOUND` if the author does not exist
+- `409 CONFLICT` if the displayName already exists
