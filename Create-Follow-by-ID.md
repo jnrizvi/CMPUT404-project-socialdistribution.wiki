@@ -2,6 +2,14 @@
 
 Creates a follow between the authors where foreign_id wants to follow author_id. This will check if the reciprocal follow already exists and sets them to be friends.
 
+#### Request Header
+
+Basic authorization (base64 encoded `username:password`):<br>
+`--header "Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="`
+
+or token authorization is required:<br>
+`--header "Authorization: Token 9d9ed917fe1ead2d1e27ac7dc233348ed2e3d4c0"`
+
 #### Request Body
 
 > | Field Name: | Value: |
