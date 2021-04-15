@@ -71,15 +71,15 @@ The following API endpoints can be used to access the **Konnect** server.
 
 #### `author/<str:author_id>/followers`
 
-1. [**GET** will return a list of followers for a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#get-authorstrauthor_idfollowers)
+1. [**GET** will return a list of followers for a given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API)
 
 #### `author/<str:author_id>/followers/<str:foreign_id>`
 
-1. [**GET** will check if the foreign author is following the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#get-authorstrauthor_idfollowersstrforeign_id)
+1. [**GET** will check if the foreign author is following the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Retrieve-Follow-by-ID)
 
-2. [**PUT** will create set the foreign author to follow the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#put-authorstrauthor_idfollowersstrforeign_id)
+2. [**PUT** will create set the foreign author to follow the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Create-Follow-by-ID)
 
-3. [**DELETE** will delete the follow of a foreign author to the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Follower-API#delete)
+3. [**DELETE** will delete the follow of a foreign author to the given author](https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki/Delete-follow-by-author-IDs)
 
 ## Friends
 
