@@ -30,5 +30,5 @@ or token authorization is required:<br>
 #### Response Codes
 
 - `200 OK` upon a successful retrieval of a profile
-- `403 FORBIDDEN` if an user is not authenticated
 - `400 BAD REQUEST` if bad information is passed in the request
+- `403 FORBIDDEN` if an user is not authenticated
