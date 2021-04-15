@@ -40,4 +40,4 @@ A JSON object requiring the following:
 
 - `200 OK` upon a successful login
 - `403 FORBIDDEN` if the authentication failed, or the user is not yet activated
-- `409 CONFLICT` if a Node tries to log in to the server as a normal user
+- `409 CONFLICT` if a server node tries to log in to the server as a normal user
