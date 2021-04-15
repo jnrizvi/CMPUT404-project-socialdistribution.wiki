@@ -5,7 +5,6 @@ This will return a list of all authors registered with the local server.
 #### Request Header
 
 Basic authorization (base64 encoded `username:password`):<br>
-
 `--header "Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="`
 
 or token authorization is required:<br>
