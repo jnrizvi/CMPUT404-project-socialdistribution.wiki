@@ -2,6 +2,14 @@
 
 This will retrieve all likes for a given author.
 
+#### Request Header
+
+Basic authorization (base64 encoded `username:password`):<br>
+`--header "Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="`
+
+or token authorization is required:<br>
+`--header "Authorization: Token 9d9ed917fe1ead2d1e27ac7dc233348ed2e3d4c0"`
+
 #### Request Requirements
 
 > No body required
@@ -50,6 +58,14 @@ This will retrieve all likes for a given author.
 ### GET `author/<str:author_id>/post/<str:post_id>/comments/<str:comment_id>/likes`
 
 This will retrieve all the likes for a given comment specified in the path.
+
+#### Request Header
+
+Basic authorization (base64 encoded `username:password`):<br>
+`--header "Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="`
+
+or token authorization is required:<br>
+`--header "Authorization: Token 9d9ed917fe1ead2d1e27ac7dc233348ed2e3d4c0"`
 
 #### Request Requirements
 
