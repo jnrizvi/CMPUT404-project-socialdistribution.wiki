@@ -2,6 +2,14 @@
 
 This will update the author object specified by the id in the request URL.
 
+#### Request Header
+
+Basic authorization (base64 encoded `username:password`):<br>
+`--header "Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ=="`
+
+or token authorization is required:<br>
+`--header "Authorization: Token 9d9ed917fe1ead2d1e27ac7dc233348ed2e3d4c0"`
+
 #### Request Requirements
 
 The host, ID, and URL of the author cannot be changed, however they can be sent in the request for a standard author object. A JSON object requiring the following:
